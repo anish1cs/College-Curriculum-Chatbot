@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+env/
+venv/
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# FAISS indexes (optional if large)
+data/vector_store_bba/
+data/vector_store_bca/
+
+# Processed data (optional)
+data/processed/
+
+# Cache
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/

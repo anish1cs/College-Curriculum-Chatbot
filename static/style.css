@@ -1,0 +1,16 @@
+body{
+
+font-family:Arial;
+margin:40px;
+
+}
+
+#chat{
+
+border:1px solid gray;
+height:400px;
+overflow:auto;
+padding:10px;
+margin:10px 0;
+
+}
